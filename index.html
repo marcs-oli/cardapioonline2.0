@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Coco Babaçu | Cardápio Digital</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span>🥥</span>
+    <h1>Coco Babaçu</h1>
+  </div>
+
+  <button class="cart-button" onclick="toggleCart()">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span id="cart-count">0</span>
+  </button>
+</header>
+
+<nav class="category-bar">
+  <button class="category active" onclick="filterCategory('allProducts')">🍽️ Todos</button>  
+  <button onclick="filterCategory('pizzas')">🍕 Pizzas</button>
+  <button onclick="filterCategory('burgers')">🍔 Hambúrgueres</button>
+  <button onclick="filterCategory('batatas')">🍟 Batatas</button>
+  <button onclick="filterCategory('bebidas')">🥤 Bebidas</button>
+  <button onclick="filterCategory('sobremesas')">🍨 Sobremesas</button>
+  <button onclick="filterCategory('combos')">📦 Combos</button>
+</nav>
+
+<main>
+  <section id="menu" class="menu-grid"></section>
+
+  <section class="about">
+    <h2>Sobre o Coco Babaçu</h2>
+    <p>
+    Na Coco Babaçu, o sabor fala alto.
+Lanches feitos com capricho, ingredientes de qualidade e aquele tempero que marca.
+Aqui, cada mordida é intensa, cada pedido é uma experiência..
+    </p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Coco Babaçu – Todos os direitos reservados
+</footer>
+
+<!-- CARRINHO -->
+<aside id="cart" class="cart hidden">
+  <header class="cart-header">
+    <h2>🛒 Seu Pedido</h2>
+    <button onclick="toggleCart()">✖</button>
+  </header>
+
+  <div id="cart-items" class="cart-items"></div>
+
+  <div class="cart-footer">
+    <div class="total">
+      Total: <strong id="cart-total">R$ 0,00</strong>
+    </div>
+
+    <button class="checkout" onclick="sendToWhatsApp()">
+      <i class="fa-brands fa-whatsapp"></i> Finalizar Pedido
+    </button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
